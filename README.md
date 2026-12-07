@@ -20,6 +20,7 @@ El ingeniero informático tiene la responsabilidad de identificar problemas real
 En el contexto cubano, el ingeniero informático debe diseñar soluciones que puedan funcionar incluso con limitaciones de conectividad, energía y recursos tecnológicos. También debe priorizar la seguridad de los datos, el mantenimiento de los sistemas y las necesidades reales de las personas. Su valor profesional está en analizar los problemas, tomar decisiones técnicas fundamentadas y crear soluciones útiles, sostenibles y seguras.
 
 Su función no consiste solamente en programar o utilizar herramientas de inteligencia artificial y servicios en la nube. También debe analizar necesidades, seleccionar tecnologías apropiadas, comprobar la calidad del software, trabajar en equipo y evaluar las consecuencias éticas y sociales de sus decisiones.
+Además, el ingeniero informático debe actuar con responsabilidad ética, respetar la privacidad de las personas y contribuir a que las tecnologías sean accesibles. Su trabajo debe favorecer la inclusión digital y ayudar a resolver necesidades de la sociedad cubana.
 
 ## Contenidos
 
