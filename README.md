@@ -17,6 +17,7 @@ Explorar tendencias tecnológicas y comprender cómo contribuyen al desarrollo d
 ## Reflexión: el rol del ingeniero informático en la Cuba digital
 
 El ingeniero informático tiene la responsabilidad de identificar problemas reales y diseñar soluciones tecnológicas viables, seguras y sostenibles. En el contexto cubano debe considerar las limitaciones de conectividad, energía y recursos materiales, además de proteger los datos y garantizar que los sistemas sean útiles para las personas.
+En el contexto cubano, el ingeniero informático debe diseñar soluciones que puedan funcionar incluso con limitaciones de conectividad, energía y recursos tecnológicos. También debe priorizar la seguridad de los datos, el mantenimiento de los sistemas y las necesidades reales de las personas. Su valor profesional está en analizar los problemas, tomar decisiones técnicas fundamentadas y crear soluciones útiles, sostenibles y seguras.
 
 Su función no consiste solamente en programar o utilizar herramientas de inteligencia artificial y servicios en la nube. También debe analizar necesidades, seleccionar tecnologías apropiadas, comprobar la calidad del software, trabajar en equipo y evaluar las consecuencias éticas y sociales de sus decisiones.
 
