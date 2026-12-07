@@ -30,3 +30,6 @@ Su función no consiste solamente en programar o utilizar herramientas de inteli
 ## Importancia de Git y GitHub
 
 Git y GitHub permiten controlar las versiones de los proyectos, conservar el historial de cambios y facilitar el trabajo colaborativo entre desarrolladores.
+## Próximos pasos
+
+Continuar aprendiendo Git desde la computadora, practicar comandos básicos y desarrollar pequeños proyectos de programación.
