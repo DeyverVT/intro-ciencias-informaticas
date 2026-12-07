@@ -27,3 +27,6 @@ Su función no consiste solamente en programar o utilizar herramientas de inteli
 - Análisis de datos y Big Data.
 - Computación en la nube.
 - Desarrollo colaborativo con Git y GitHub.
+## Importancia de Git y GitHub
+
+Git y GitHub permiten controlar las versiones de los proyectos, conservar el historial de cambios y facilitar el trabajo colaborativo entre desarrolladores.
